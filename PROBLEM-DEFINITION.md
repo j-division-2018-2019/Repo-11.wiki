@@ -16,6 +16,9 @@ Users:
 |what should be its max dimensions?|
 |how much weight should it be able to carry?|
 |what should be the max weight of the machine?|
+|how will it be controlled by the user|
+|what should be its mechanism? should it have arms?(monkey like movement or smooth movement?)|
+
 
 
 
