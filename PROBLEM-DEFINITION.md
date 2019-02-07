@@ -27,7 +27,6 @@ Users:
 | 2. | Stability |
 | 3. | Budget |
 | 4. | Safety of cargo |
-| 5. | Speed |
 
 # Pair-Wise Comparision Chart
 | Objectives | User friendly | Stability | Budget | Safety of cargo | Score |
