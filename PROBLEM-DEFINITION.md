@@ -21,15 +21,16 @@ Users:
 |what feature should it posses?|
 
  #  Design Objectives   
-|user friendly|
+|S.no.|Objectives|
+|-----|----------|
+| 1. | user friendly |
+| 2. | stability |
+| 3. | budget |
+| 4. | safety of cargo |
+| 5. | speed |
 
-|stability|
+# Pair-Wise Comparision Chart
 
-|budget|
-
-|safety of cargo|
-
-|speed |
    
 
 
