@@ -38,6 +38,32 @@ Users:
 | safety of cargo |
 | speed |
 
+# Objective Ranks In The Order Of The Preference
+1)
+2)
+3)
+4)
+5)
+
+# Problem Definition Version 1.1
+
+
+
+
+
+## Identify Constraints
+
+
+# Problem Definition Version 1.2
+
+
+
+## Functions
+
+
+# Problem Definition Version 1.3
+
+
 
 
    
