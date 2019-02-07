@@ -105,6 +105,32 @@ The ETH-RLY02 provides two volt free contact relay outputs with a current rating
 
 4)LED Series and Parallel Connections
 
+# 5)Toy servo SG90
+
+
+![LOGO](https://components101.com/sites/default/files/components/Servo-Motor.jpg)
+
+Most of the hobby Servo motors operates from 4.8V to 6.5V, the higher the voltage higher the torque we can achieve, but most commonly they are operated at +5V.  Almost all hobby servo motors can rotate only from 0° to 180° due to their gear arrangement so make sure you project can live with the half circle if no, you can prefer for a 0° to 360° motor or modify the motor to make a full circle. The gears in the motors are easily subjected to wear and tear, so if your application requires stronger and long running motors you can go with metal gears or just stick with normal plastic gear.
+
+Next comes the most important parameter, which is the torque at which the motor operates. Again there are many choices here but the commonly available one is the 2.5kg/cm torque which comes with the Towerpro SG90 Motor. This 2.5kg/cm torque means that the motor can pull a weight of 2.5kg when it is suspended at a distance of 1cm. So if you suspend the load at 0.5cm then the motor can pull a load of 5kg similarly if you suspend the load at 2cm then can pull only 1.25. Based on the load which you use in the project you can select the motor with proper torque.
+
+# Applications
+
+1)Used as actuators in many robots like Biped Robot, Hexapod, robotic arm etc..
+
+2)Commonly used for steering system in RC toys
+
+3)Robots where position control is required without feedback
+
+4)Less weight hence used in multi DOF robots like humanoid robots
+
+
+# 6)Stpper Motor 28BYJ48
+
+![LOGO](https://sc02.alicdn.com/kf/HTB1NRSHKFXXXXb7XFXXq6xXFXXXr/24byj48-stepper-motor-stepper-gear-motor.jpg)
+
+
+
 
 
 
