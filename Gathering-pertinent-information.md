@@ -143,8 +143,23 @@ The stepper motor uses the theory of operation for magnets to make the motor sha
 
 4)Consumer Electronics – Stepper motors in cameras for automatic digital camera focus and zoom functions.
 
-# 
+# 4)Potentiometer 10k
 
+![LOGO](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potentiometer.jpg/800px-Potentiometer.jpg)
+
+A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider[1]. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat.The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage); the component is an implementation of the same principle, hence its name.
+
+Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment. Potentiometers operated by a mechanism can be used as position transducers, for example, in a joystick. Potentiometers are rarely used to directly control significant power (more than a watt), since the power dissipated in the potentiometer would be comparable to the power in the controlled load.
+
+# Applications
+
+1)Audio control
+
+2)Television
+
+3)Motion control
+
+4)Transducers
 
 
 
