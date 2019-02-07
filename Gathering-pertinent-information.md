@@ -161,6 +161,9 @@ Potentiometers are commonly used to control electrical devices such as volume co
 
 4)Transducers
 
+Reference:
+1)https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
 
 
 
