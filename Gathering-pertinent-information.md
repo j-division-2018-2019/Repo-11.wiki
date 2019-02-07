@@ -21,7 +21,7 @@ These are some already existing solutions,please check the below links.
 [Rope Climbing Robot](https://youtu.be/BImzhz3UmAc) | The robot has been made using 3 pcs of AX-12 actuators, two F3 brackets and other plastic parts and also CM-5 controller. I have worked on mechanical design and my friend on programming.Robot begins to move when we press U button and grippers open and close with L and R buttons. We can stop it with D button.
 [Rope Climbing Robot - First Attempt](https://youtu.be/pgW8TuoIT9E) | The robot uses 3 servo motors.  The "gripper" motors on the ends are Hi-tech 411's.  The "hinge" servo is a Hi-Tech 645MG.  A Maxbotix ultrasonic sensor is used at each end to detect the top and bottom of the rope by sensing the piece of wood at top and the floor at the bottom.  The microcontroller is an arduino pro mini.
 
-# Components
+# Major Components we use for our project
 
 # 1)Arduino mega 2560
 
