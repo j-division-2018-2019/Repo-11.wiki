@@ -30,10 +30,10 @@ Users:
 | 5. | Speed |
 
 # Pair-Wise Comparision Chart
-| Objectives | User friendly | Stability | Budget |Safety of cargo | Speed |
+| Objectives | User friendly | Stability | Budget |Safety of cargo | Score |
 |----------|---------------|-----------|--------|----------------|-------|
-| User friendly |
-| Stability |
+| User friendly | **** | 0 |
+| Stability | 1 |
 | Budget |
 | Safety of cargo |
 | Speed |
@@ -43,7 +43,6 @@ Users:
 2)
 3)
 4)
-5)
 
 # Problem Definition Version 1.1
 Design a stable robot which can walk on a rope and move a given cargo payload through a specific distance simultaneously.
