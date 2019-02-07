@@ -30,6 +30,15 @@ Users:
 | 5. | speed |
 
 # Pair-Wise Comparision Chart
+| Objectives | user friendly | stability | budget |safety of cargo | speed |
+|----------|---------------|-----------|--------|----------------|-------|
+| user friendly |
+| stability |
+| budjet |
+| safety of cargo |
+| speed |
+
+
 
    
 
