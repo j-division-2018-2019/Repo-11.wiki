@@ -186,6 +186,10 @@ Potentiometers are commonly used to control electrical devices such as volume co
 
 7)https://www3.panasonic.biz/ac/ae/control/relay/app_circuits/index.jsp
 
+8)https://www.quora.com/What-are-the-principles-of-a-cable-car
+
+
+
 
 
 
