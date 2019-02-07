@@ -7,6 +7,7 @@ clients:
 
 Users: 
 
-| questions such as | This question helps the designer to |
-|-------------------|-------------------------------------|
+|           # questions such as         | # This question helps the designer to |
+|---------------------------------------|---------------------------------------|
+| Should the machine be portable?       | 
 
