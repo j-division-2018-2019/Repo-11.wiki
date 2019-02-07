@@ -30,13 +30,12 @@ Users:
 | 5. | Speed |
 
 # Pair-Wise Comparision Chart
-| Objectives | User friendly | Stability | Budget |Safety of cargo | Score |
+| Objectives | User friendly | Stability | Budget | Safety of cargo | Score |
 |----------|---------------|-----------|--------|----------------|-------|
-| User friendly | **** | 0 |
-| Stability | 1 |
-| Budget |
-| Safety of cargo |
-| Speed |
+| User friendly | **** | 0 | 1 | 0 | 1 |
+| Stability | 1 | **** | 1 | 1 | 3 |
+| Budget | 0 | 0 | **** | 0 | 0 |
+| Safety of cargo | 1 | 0 | 1 | **** | 2 |
 
 # Objective Ranks In The Order Of The Preference
 1)
