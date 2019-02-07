@@ -23,6 +23,17 @@ These are some already existing solutions,please check the below links.
 
 # Components
 
-#1)Arduino mega 2560
+# 1)Arduino mega 2560
 
+
+![LOGO](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/500x375/f8876a31b63532bbba4e781c30024a0a/a/0/a000067_iso_1_.jpg)
+
+The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. The Mega 2560 board is compatible with most shields designed for the Uno and the former boards Duemilanove or Diecimila. The Mega 2560 is an update to the Arduino Mega, which it replaces.
+
+# Applications
+1)Voice-Controlled Home Automation System
+
+2)ARDUINO HUNTS (AND SEES) THE WUMPUS
+
+3)Simple Arduino Radio with TEA5767
 
