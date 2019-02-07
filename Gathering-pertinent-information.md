@@ -161,8 +161,21 @@ Potentiometers are commonly used to control electrical devices such as volume co
 
 4)Transducers
 
-Reference:
+# Reference:
+
 1)https://store.arduino.cc/usa/arduino-mega-2560-rev3
+
+2)https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+
+3)https://en.wikipedia.org/wiki/Potentiometer
+
+4)https://components101.com/servo-motor-basics-pinout-datasheet
+
+5)https://duino4projects.com/arduino-mega-2560-projects-list/
+
+6)https://www.elprocus.com/stepper-motor-types-advantages-applications/
+
+7)https://www3.panasonic.biz/ac/ae/control/relay/app_circuits/index.jsp
 
 
 
