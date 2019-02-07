@@ -89,4 +89,23 @@ DC motors were the first type widely used, since they could be powered from exis
 4)Shapers
 
 
+![LOGO](http://www.yourduino.com/sunshop/images/products/large_171_relay-2-1-450.jpg)
+
+The ETH-RLY02 provides two volt free contact relay outputs with a current rating of up to 16Amp each. The module is power from a 12vdc supply which can be regulated or unregulated. The DC input jack is 2.1mm with positive core polarity, DC supplies are required to supply at least 500mA at 12vdc. The relays are SPCO (Single Pole Change Over) types. The normally open, normally closed and common pins are all available on the screw terminals.
+
+# Applications
+
+The ETH-RLY02 provides two volt free contact relay outputs with a current rating of up to 16Amp each. The module is power from a 12vdc supply which can be regulated or unregulated. The DC input jack is 2.1mm with positive core polarity, DC supplies are required to supply at least 500mA at 12vdc. The relays are SPCO (Single Pole Change Over) types. The normally open, normally closed and common pins are all available on the screw terminals.
+
+1)Relay Drive by Means of a Transistor
+
+2)Relay Drive by Means of SCR
+
+3)Relay Drive from External Contacts
+
+4)LED Series and Parallel Connections
+
+
+
+
 
