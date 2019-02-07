@@ -55,3 +55,38 @@ An infrared sensor is an electronic device, that emits in order to sense some as
 
 4)Gas Analyzers
 
+# 3)DC Motor
+
+![LOGO](https://upload.wikimedia.org/wikipedia/commons/0/04/Electric_motor_cycle_2.png)
+
+
+Workings of a brushed electric motor with a two-pole rotor (armature) and permanent magnet stator. "N" and "S" designate polarities on the inside axis faces of the magnets; the outside faces have opposite polarities. The + and - signs show where the DC current is applied to the commutator which supplies current to the armature coils
+Part of a series of articles about
+Electromagnetism
+Solenoid
+Electricity Magnetism
+Electrostatics[show]
+Magnetostatics[show]
+Electrodynamics[show]
+Electrical network[show]
+Covariant formulation[show]
+Scientists[show]
+vte
+
+The Pennsylvania Railroad's class DD1 locomotive running gear was a semi-permanently coupled pair of third rail direct current electric locomotive motors built for the railroad's initial New York-area electrification when steam locomotives were banned in the city (locomotive cab removed here).
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor.
+
+DC motors were the first type widely used, since they could be powered from existing direct-current lighting power distribution systems. A DC motor's speed can be controlled over a wide range, using either a variable supply voltage or by changing the strength of current in its field windings. Small DC motors are used in tools, toys, and appliances. The universal motor can operate on direct current but is a lightweight brushed motor used for portable power tools and appliances. Larger DC motors are used in propulsion of electric vehicles, elevator and hoists, or in drives for steel rolling mills. The advent of power electronics has made replacement of DC motors with AC motors possible in many applications.
+
+# Applications
+
+1)Lathes
+
+2)Drills
+
+3)Boring mills
+
+4)Shapers
+
+
+
