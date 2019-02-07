@@ -18,6 +18,19 @@ Users:
 |what should be the max weight of the machine?|
 |how will it be controlled by the user|
 |what should be its mechanism? should it have arms?(monkey like movement or smooth movement?)|
+|what feature should it posses?|
+
+ #  Design Objectives   
+|user friendly|
+
+|stability|
+
+|budget|
+
+|safety of cargo|
+
+|speed |
+   
 
 
 
