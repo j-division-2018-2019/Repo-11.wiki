@@ -12,4 +12,13 @@ Users:
 | Should the machine be portable?       | 
 | On what energy source should it work? |
 | How much distance does it need to cover at once?|
+
+|how much the machine should cost?|
+|what should be its max dimensions?|
+how much weight should it be able to carry?|
+what should be the max weight of the machine?|
+
+
+
+
  
