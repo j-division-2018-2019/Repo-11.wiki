@@ -21,6 +21,15 @@ These are some already existing solutions,please check the below links.
 [Rope Climbing Robot](https://youtu.be/BImzhz3UmAc) | The robot has been made using 3 pcs of AX-12 actuators, two F3 brackets and other plastic parts and also CM-5 controller. I have worked on mechanical design and my friend on programming.Robot begins to move when we press U button and grippers open and close with L and R buttons. We can stop it with D button.
 [Rope Climbing Robot - First Attempt](https://youtu.be/pgW8TuoIT9E) | The robot uses 3 servo motors.  The "gripper" motors on the ends are Hi-tech 411's.  The "hinge" servo is a Hi-Tech 645MG.  A Maxbotix ultrasonic sensor is used at each end to detect the top and bottom of the rope by sensing the piece of wood at top and the floor at the bottom.  The microcontroller is an arduino pro mini.
 
+# CABLE CAR
+
+ A cable car is a public transit vehicle which runs on rails and which moves primarily by gripping and ungripping an endless cable which runs in a conduit under the street. Cable car systems are also known as cable tramways. A cable car is not a funicular, like the Angel's Flight in Los Angeles, California. A funicular usually uses two counterbalanced cars which are permanently attached to a finite cable. Overhead cable cars, like the ones in Singapore and Gibraltar have many of the features of cable cars which run on rails... 
+![Image of cable car](https://images.unsplash.com/photo-1544989164-31dc3c645987?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60) 
+![image](https://images.unsplash.com/photo-1541602253373-7122efdd2663?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=500&q=60)
+
+
+
+
 # Major Components we use for our project
 
 # 1)Arduino mega 2560
