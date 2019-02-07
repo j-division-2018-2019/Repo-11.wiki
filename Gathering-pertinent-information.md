@@ -15,11 +15,11 @@ Robotics is an exciting field in engineering and natural sciences. Robotics has 
 
 These are some already existing solutions,please check the below links.
 
-https://youtu.be/LDC5t2SaqJ8 | This video is about a rope climbing robot. It is an easy to make robot. Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down. 
+[How to make a rope climbing robot](https://youtu.be/LDC5t2SaqJ8) | This video is about a rope climbing robot. It is an easy to make robot. Step by step instructions are given on how to make it at home. Its single motor robot which can climb up as well as can climb down. 
 -|-
-https://youtu.be/h0R1OUNKOWg | Very simple mechanism used to make The Rope Car Robot. A fully automatic rope car which stops for some time at the destination and again come back.
-https://youtu.be/BImzhz3UmAc | The robot has been made using 3 pcs of AX-12 actuators, two F3 brackets and other plastic parts and also CM-5 controller. I have worked on mechanical design and my friend on programming.Robot begins to move when we press U button and grippers open and close with L and R buttons. We can stop it with D button.
-https://youtu.be/pgW8TuoIT9E | The robot uses 3 servo motors.  The "gripper" motors on the ends are Hi-tech 411's.  The "hinge" servo is a Hi-Tech 645MG.  A Maxbotix ultrasonic sensor is used at each end to detect the top and bottom of the rope by sensing the piece of wood at top and the floor at the bottom.  The microcontroller is an arduino pro mini.
+[How to make The Rope Car Robot](https://youtu.be/h0R1OUNKOWg) | Very simple mechanism used to make The Rope Car Robot. A fully automatic rope car which stops for some time at the destination and again come back.
+[Rope Climbing Robot](https://youtu.be/BImzhz3UmAc) | The robot has been made using 3 pcs of AX-12 actuators, two F3 brackets and other plastic parts and also CM-5 controller. I have worked on mechanical design and my friend on programming.Robot begins to move when we press U button and grippers open and close with L and R buttons. We can stop it with D button.
+[Rope Climbing Robot - First Attempt](https://youtu.be/pgW8TuoIT9E) | The robot uses 3 servo motors.  The "gripper" motors on the ends are Hi-tech 411's.  The "hinge" servo is a Hi-Tech 645MG.  A Maxbotix ultrasonic sensor is used at each end to detect the top and bottom of the rope by sensing the piece of wood at top and the floor at the bottom.  The microcontroller is an arduino pro mini.
 
 
 
