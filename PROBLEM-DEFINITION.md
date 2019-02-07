@@ -38,10 +38,10 @@ Users:
 | Safety of cargo | 1 | 0 | 1 | **** | 2 |
 
 # Objective Ranks In The Order Of The Preference
-1)
-2)
-3)
-4)
+1) Stability
+2) Safety of cargo
+3) User friendly
+4) Budget
 
 # Problem Definition Version 1.1
 Design a stable robot which can walk on a rope and move a given cargo payload through a specific distance simultaneously.
