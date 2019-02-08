@@ -21,6 +21,14 @@
 | What should be its mechanism? should it have arms?(monkey like movement or smooth movement?)|It should have a smooth movement(like a cable car)| Establish Functions |
 |In what directions can the robot be moved?|It should be able to move in two direction(Forward and Backwards)|Establish Functions|
 |How will the robot pick the cargo?|It will pick the cargo using a hand clipper installed inside it|Establish Functions|
+
+# Requirement Table
+|Observation from the survey|Requirements|
+|---------------------------|------------|
+|The robot might miscontact with the rope and fall off the rope|There has to a be a counter-measure to prevent it from falling down|
+|The robot should stop if it witnesses some hurdle along its path|Braking system must be installed in the robot|
+|The robot should be able to pick up the cargo by itself|A clipper must be installed in the robot to help it to pick the cargo|
+|The robot must be controlled remotely|A wireless connection must be setup between the robot and the user|
  
  #  Design Objectives   
 |S.no.|Objectives|
@@ -30,12 +38,7 @@
 | 3. | Portability |
 | 4. | Safety of cargo |
 
-|Observation from the survey|Requirements|
-|---------------------------|------------|
-|The robot might miscontact with the rope and fall off the rope|There has to a be a counter-measure to prevent it from falling down|
-|The robot should stop if it witnesses some hurdle along its path|Braking system must be installed in the robot|
-|The robot should be able to pick up the cargo by itself|A clipper must be installed in the robot to help it to pick the cargo|
-|The robot must be controlled remotely|A wireless connection must be setup between the robot and the user|
+
 
 
 # Pair-Wise Comparison Chart
