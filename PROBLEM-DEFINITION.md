@@ -9,7 +9,7 @@
 
 |             Questions such as         |Answers|   This question helps the designer to |
 |---------------------------------------|--------|--------------------------------|
-| What should be the main objective of the robot|The robot should move on a rope and should be able to carry some payload from one point to another and should be stable|
+| What should be the main objective of the robot|The robot should move on a rope and should be able to carry some payload from one point to another and should be stable|Establish Client's Objective |
 | Should the machine be portable?       | Yes,the machine needs to be portable | Establish Client's Objective |
 | On what energy source should it work? | It should work on DC source | Establish Client's Objective |
 | How much distance does it need to cover at once?| Atleast 5m | Establish Client's Objective |
@@ -25,10 +25,10 @@
 |-----|----------|
 | 1. | User friendly |
 | 2. | Stability |
-| 3. | Portablity |
+| 3. | Portability |
 | 4. | Safety of cargo |
 
-# Pair-Wise Comparision Chart
+# Pair-Wise Comparison Chart
 | Objectives | User friendly | Stability | Portability | Safety of cargo | Score |
 |----------|---------------|-----------|--------|----------------|-------|
 | User friendly | **** | 0 | 1 | 0 | 1 |
