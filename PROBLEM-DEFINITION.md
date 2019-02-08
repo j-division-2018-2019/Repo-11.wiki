@@ -43,14 +43,14 @@
 4) Portability
 
 # Problem Definition Version 1.1
-Design a stable robot which can walk on a rope and move a given cargo payload through a specific distance simultaneously.
+Design a stable robot which can walk on a rope.
 ## Identify Constraints
 * The robot must be able to lift a minimum load of 200gms
 * The budget must not exceed a total of Rs. 4000
 * The overall dimension of the machine should not exceed 9/5/12 inches
 * The weight of the robot must not exceed 1.5 kgs
 # Problem Definition Version 1.2
-Design a stable robot of the dimensions 9/5/12 inches which can walk on a rope.It should be able to lift a minimum of 200gm of cargo with the price not exceeding Rs. 4000.
+Design a stable robot of the dimensions 9/5/12 inches and max weight of 1.5 kgs which can walk on a rope.It should be able to lift a minimum of 200gm of cargo with the price not exceeding Rs. 4000.
 ## Functions
 * The machine must be able to carry some cargo from one place to another
 * It should be able to pickup all kinds of objects
