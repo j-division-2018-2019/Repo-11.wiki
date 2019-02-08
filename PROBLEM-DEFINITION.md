@@ -29,6 +29,14 @@
 | 3. | Portability |
 | 4. | Safety of cargo |
 
+|Observation from the survey|Requirements|
+|---------------------------|------------|
+|The robot might miscontact with the rope and fall off the rope|There has to a be a counter-measure to prevent it from falling down|
+|The robot should stop if it witnesses some hurdle along its path|Braking system must be installed in the robot|
+|The robot should be able to pick up the cargo by itself|A clipper must be installed in the robot to help it to pick the cargo|
+|The robot must be controlled remotely|A wireless connection must be setup between the robot and the user|
+
+
 # Pair-Wise Comparison Chart
 | Objectives | User friendly | Stability | Portability | Safety of cargo | Score |
 |----------|---------------|-----------|--------|----------------|-------|
