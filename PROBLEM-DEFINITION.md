@@ -19,6 +19,7 @@
 | What should be the max weight of the machine? | The weight shouldn't exceed 1.5 kgs |Identify Constraints |
 | How will it be controlled by the user? | The machine must be controlled remotely| Establish Functions |
 | What should be its mechanism? should it have arms?(monkey like movement or smooth movement?)|It should have a smooth movement(like a cable car)| Establish Functions |
+|In what directions can the robot be moved?|It should be able to move in two direction(Forward and Backwards)|Establish Functions|
  
  #  Design Objectives   
 |S.no.|Objectives|
