@@ -28,11 +28,11 @@
 | 4. | Safety of cargo |
 
 # Pair-Wise Comparision Chart
-| Objectives | User friendly | Stability | Budget | Safety of cargo | Score |
+| Objectives | User friendly | Stability | Portability | Safety of cargo | Score |
 |----------|---------------|-----------|--------|----------------|-------|
 | User friendly | **** | 0 | 1 | 0 | 1 |
 | Stability | 1 | **** | 1 | 1 | 3 |
-| Portablity | 0 | 0 | **** | 0 | 0 |
+| Portability | 0 | 0 | **** | 0 | 0 |
 | Safety of cargo | 1 | 0 | 1 | **** | 2 |
 
 # Objective Ranks In The Order Of The Preference
