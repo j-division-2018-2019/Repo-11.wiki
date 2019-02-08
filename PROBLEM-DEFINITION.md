@@ -1,7 +1,7 @@
 # Case Study
 * Need Statement:Rope Walking Robot
 
-* Designers: Naman Anand, Mahesh, Madhukeshwar, Junaid.
+* Designers: Naman Anand, Mahesh Pishe, Madhukeshwar Hegde, Junaid sheikh.
 
 * Client : Mr. Raghuraja Adi 
 
