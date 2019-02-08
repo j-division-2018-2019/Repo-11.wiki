@@ -66,11 +66,12 @@ Design a stable robot which can walk on a rope.
 Design a stable robot of the dimensions 9/5/12 inches and max weight of 1.5 kgs which can walk on a rope.It should be able to lift a minimum of 200gm of cargo with the price not exceeding Rs. 4000.
 ## Functions
 * The machine must be able to carry some cargo from one place to another
+* The machine should be able to pick up cargo by itself
 * It should be able to pickup all kinds of objects
 * Should be remotely controlled
 * It should stop automatically if it detects any obstacle in its path
 # Problem Definition Version 1.3
-Design a stable robot of the dimensions 9/5/12 inches which can walk on a rope and move a given cargo payload through a specific distance simultaneously.It should be able to lift a minimum of 200gm of cargo with the price not exceeding Rs. 4000.Being a user-friendly device, the user must be able to control it remotely.The robot should also stop if it detects any obstacles in its path to prevent self damage.
+Design a stable robot of the dimensions 9/5/12 inches which can walk on a rope,self pick and move a given cargo payload through a specific distance simultaneously.It should be able to lift a minimum of 200gm of cargo with the price not exceeding Rs. 4000.Being a user-friendly device, the user must be able to control it remotely.The robot should also stop if it detects any obstacles in its path to prevent self damage.
 
 
    
