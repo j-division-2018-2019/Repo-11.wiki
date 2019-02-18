@@ -47,12 +47,12 @@
 
 
 
-1) Uses a hook in order to load and unload the cargo
+### 1) Uses a hook in order to load and unload the cargo
 
-2)The cargo box is mounted with an Screw hook and the robot picks it up using another
+### 2)The cargo box is mounted with an Screw hook and the robot picks it up using another
 
-3)Uses Geared Wheels and DC motors
+### 3)Uses Geared Wheels and DC motors
 
-4)A flexible link is mounted on the clamp for picking
+### 4)A flexible link is mounted on the clamp for picking
 
 
