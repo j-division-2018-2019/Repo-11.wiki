@@ -6,7 +6,8 @@
 2. Cargo transportation
 3. Stopping mechanism
 4. Warning alerts
-
+# GLASS BOX
+![glass box](https://user-images.githubusercontent.com/47118028/52950627-bf15ad00-33a5-11e9-8ad9-adb1345dfe80.png)
 
 
 ## Morphological Chart
