@@ -37,3 +37,8 @@
 |5.|Control|Laptop|Mobile|Tablet|External Remote|
 |6.|Warning alert|LEDs|Beep sound|LCD|Vibration|
 
+# Conceptual Designs:
+
+# Design Idea 1.
+
+
