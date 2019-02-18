@@ -45,6 +45,8 @@
 ![img_20190219_003210](https://user-images.githubusercontent.com/47118028/52972525-30bf1c80-33e1-11e9-8a85-c0e5601230c3.jpg)
 ](url)
 
+
+
 1) Uses a hook in order to load and unload the cargo
 
 2)The cargo box is mounted with an Screw hook and the robot picks it up using another
