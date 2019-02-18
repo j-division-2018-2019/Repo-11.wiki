@@ -7,6 +7,8 @@
 3. Stopping mechanism
 4. Warning alerts
 
+
+
 ## Morphological Chart
 |SI. no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
