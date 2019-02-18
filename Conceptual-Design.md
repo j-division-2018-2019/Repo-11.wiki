@@ -6,19 +6,6 @@
 2. Cargo transportation
 3. Stopping mechanism
 4. Warning alerts
-# GLASS BOX
-![glass box](https://user-images.githubusercontent.com/47118028/52950627-bf15ad00-33a5-11e9-8ad9-adb1345dfe80.png)
-
-
-## Morphological Chart
-|SI. no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|------|---------|------|------|------|------|
-|1.|Energy Source|Batteries|Adapters|Solar Panels|Solar panels with battery|
-|2.|Sensors|Ultrasonic sensor|IR sensor|Sound sensor|PIR|
-|3.|Connectivity|Bluetooth|WLAN|RF module| |
-|4.|Loading/Unloading|Robotic gripper|Hook|Horizontal plates|
-|5.|Control|Laptop|Mobile|Tablet|External Remote|
-|6.|Warning alert|LEDs|Beep sound|LCD|Vibration|
 
 ## User Interaction system behaviour table
 |User actions|System behaviour|
@@ -35,3 +22,18 @@
 |****|Unloads the cargo|
 |****|Sends the notification|
 |User shuts the system down|****|
+
+# GLASS BOX
+![glass box](https://user-images.githubusercontent.com/47118028/52950627-bf15ad00-33a5-11e9-8ad9-adb1345dfe80.png)
+
+
+## Morphological Chart
+|SI. no|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|---------|------|------|------|------|
+|1.|Energy Source|Batteries|Adapters|Solar Panels|Solar panels with battery|
+|2.|Sensors|Ultrasonic sensor|IR sensor|Sound sensor|PIR|
+|3.|Connectivity|Bluetooth|WLAN|RF module| |
+|4.|Loading/Unloading|Robotic gripper|Hook|Horizontal plates|
+|5.|Control|Laptop|Mobile|Tablet|External Remote|
+|6.|Warning alert|LEDs|Beep sound|LCD|Vibration|
+
