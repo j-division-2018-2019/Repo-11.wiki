@@ -19,3 +19,19 @@
 |4.|Loading/Unloading|Robotic gripper|Hook|Horizontal plates|
 |5.|Control|Laptop|Mobile|Tablet|External Remote|
 |6.|Warning alert|LEDs|Beep sound|LCD|Vibration|
+
+## User Interaction system behaviour table
+|User actions|System behaviour|
+|------------|----------------|
+|Supply the power input|System initializes|
+|****|Asks user for the cargo|
+|User places the cargo|System detects the cargo|
+|****|System picks up the cargo|
+|****|System notifies the user regarding the locking of the cargo|
+|****|Asks the user for the distance to be covered|
+|User inputs the distance|System accepts the input|
+|****|Covers the desired distance|
+|****|Sends the notification|
+|****|Unloads the cargo|
+|****|Sends the notification|
+|User shuts the system down|****|
