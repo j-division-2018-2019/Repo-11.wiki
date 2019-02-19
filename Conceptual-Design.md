@@ -23,6 +23,9 @@
 |****|Sends the notification|
 |User shuts the system down|****|
 
+## Functional Tree
+![func-tree](https://user-images.githubusercontent.com/46650369/52986960-6256d880-341f-11e9-8938-e2f21b3b91cc.jpeg)
+
 # GLASS BOX
 ![glass box](https://user-images.githubusercontent.com/47118028/52950627-bf15ad00-33a5-11e9-8ad9-adb1345dfe80.png)
 
