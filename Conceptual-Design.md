@@ -1,5 +1,5 @@
 # BLACK BOX
-![Cargo Carrying Robot](https://i.ibb.co/ccdwBgB/45929023-ba210e80-bf69-11e8-8fbd-14024612513a.jpg)
+![Cargo Carrying Robot](https://user-images.githubusercontent.com/46650369/52988476-6c7bd580-3425-11e9-90f3-d2daa9c7c733.jpg)
 
 ## LIST OF MAIN FUNCTIONS
 1. Rope walking capabilities
