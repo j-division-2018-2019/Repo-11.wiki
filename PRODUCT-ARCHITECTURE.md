@@ -1,4 +1,4 @@
-# objectives
+# OBJECTIVES
 
 1)user friendly
 
@@ -8,7 +8,7 @@
 
 4)safety of cargo
 
-# weightage
+# WEIGHTAGE
 
 | objectives | weightage|
 |------------| ---------|
@@ -30,4 +30,31 @@
 |+ SCORE |  |  |  |  |  |
 |- SCORE |  |  |  |  |  |
 |TOTAL |  |  |  |  |  |
+
+# JUSTIFICATION
+## USER FRIENDLY
+|DESIGN NUMBER | SCORE | JUSTIFICATION |
+|--------------|-------|---------------|
+| | | |
+
+## STABILITY
+|DESIGN NUMBER | SCORE | JUSTIFICATION |
+|--------------|-------|---------------|
+| | | |
+
+## SAFETY 
+|DESIGN NUMBER | SCORE | JUSTIFICATION |
+|--------------|-------|---------------|
+| | | |
+
+## SAFETY OF CARGO
+|DESIGN NUMBER | SCORE | JUSTIFICATION |
+|--------------|-------|---------------|
+| | | |
+
+## COST
+|DESIGN NUMBER | SCORE | JUSTIFICATION |
+|--------------|-------|---------------|
+| | | |
+
 
