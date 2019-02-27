@@ -1,9 +1,9 @@
 # objectives
 
-## 1)user friendly
+1)user friendly
 
-## 2)stability
+2)stability
 
-## 3)safety
+3)safety
 
-## 4)safety of cargo
+4)safety of cargo
