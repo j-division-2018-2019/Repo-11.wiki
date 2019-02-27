@@ -22,11 +22,11 @@
 
 |OBJECTIVE | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4|
 |-----------|---------------|---------------|---------------|--------------|----------|
-|USER FRIENDLY |  |  |  |  |  |
-|STABILITY |  |  |  |  |  |
-|SAFETY |  |  |  |  |  |
-|SAFETY OF CARGO |  |  |  |  |  |
-|COST |  |  |  |  |  |
+|USER FRIENDLY | 6 |  |  |  |  |
+|STABILITY | 8 |  |  |  |  |
+|SAFETY | 7 |  |  |  |  |
+|SAFETY OF CARGO |  5|  |  |  |  |
+|COST | 5 |  |  |  |  |
 |+ SCORE |  |  |  |  |  |
 |- SCORE |  |  |  |  |  |
 |TOTAL |  |  |  |  |  |
@@ -56,11 +56,31 @@
 |-| SAFETY OF CARGO |  |  |
 |-| COST |  |  |
 
-## CLUSTERED FUNCTIONAL TREE
+# CLUSTERED GLASS BOX
 
-[
-![52986960-6256d880-341f-11e9-8938-e2f21b3b91cc](https://user-images.githubusercontent.com/47118028/53479294-b8222500-3a9e-11e9-8074-2c314b57cc5f.jpeg)
-](url)
+# SUBSYSTEM LIST
+
+1) Picking and unpicking unit
+2) Movement unit
+
+# INTERACTION BETWEEN SUBSYSTEMS
+
+| SB1 | SB2 |
+|-----|-----|
+| Data |  |
+| Material |  |
+| Energy |  |
+| Spatial |  |
+
+## Justification
 
 
+| SB2 | SB1 |
+|-----|-----|
+| Data |  |
+| Material |  |
+| Energy |  |
+| Spatial |  | 
+
+## Justification
 
