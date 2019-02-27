@@ -32,29 +32,8 @@
 |TOTAL |  |  |  |  |  |
 
 # JUSTIFICATION
-## USER FRIENDLY
-|DESIGN NUMBER | SCORE | JUSTIFICATION |
-|--------------|-------|---------------|
-| | | |
 
-## STABILITY
-|DESIGN NUMBER | SCORE | JUSTIFICATION |
-|--------------|-------|---------------|
-| | | |
-
-## SAFETY 
-|DESIGN NUMBER | SCORE | JUSTIFICATION |
-|--------------|-------|---------------|
-| | | |
-
-## SAFETY OF CARGO
-|DESIGN NUMBER | SCORE | JUSTIFICATION |
-|--------------|-------|---------------|
-| | | |
-
-## COST
-|DESIGN NUMBER | SCORE | JUSTIFICATION |
-|--------------|-------|---------------|
-| | | |
-
+| DESIGN NUMBER | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+|---------------|-----------|-------------|---------------|
+| 1 | USER FRIENDLY |  |  |
 
