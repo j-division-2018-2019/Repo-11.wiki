@@ -7,3 +7,6 @@
 3)safety
 
 4)safety of cargo
+
+# weightage
+
