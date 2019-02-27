@@ -36,4 +36,9 @@
 | DESIGN NUMBER | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |---------------|-----------|-------------|---------------|
 | 1 | USER FRIENDLY |  |  |
+|-| STABILITY |  |  |
+|-| SAFETY |  |  |
+|-| SAFETY OF CARGO |  |  |
+|-| COST |  |  |
+
 
