@@ -22,39 +22,39 @@
 
 |OBJECTIVE | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4|
 |-----------|---------------|---------------|---------------|--------------|----------|
-|USER FRIENDLY | 6 |  |  |  |  |
-|STABILITY | 8 |  |  |  |  |
-|SAFETY | 7 |  |  |  |  |
-|SAFETY OF CARGO |  5|  |  |  |  |
-|COST | 5 |  |  |  |  |
-|+ SCORE |  |  |  |  |  |
-|- SCORE |  |  |  |  |  |
-|TOTAL |  |  |  |  |  |
+|USER FRIENDLY | 6 | + | DATUM | 0 | - |
+|STABILITY | 8 | 0 | DATUM | ++ | - |
+|SAFETY | 7 | - | DATUM | + | 0 |
+|SAFETY OF CARGO |  5 | -- | DATUM  | ++ | 0 |
+|COST | 5 | 0 | DATUM | 0 | + |
+|+ SCORE |  | 0 | 0 | 33 | 5 |
+|- SCORE |  | 11 | 0 | 0 | 14 |
+|TOTAL |  |  -11 | 0 | 33 | 9 |
 
 # JUSTIFICATION
 
 | DESIGN NUMBER | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |---------------|-----------|-------------|---------------|
-| 1. | USER FRIENDLY |  |  |
-|-| STABILITY |  |  |
-|-| SAFETY |  |  |
-|-| SAFETY OF CARGO |  |  |
-|-| COST |  |  |
-| 2. | USER FRIENDLY |  |  |
-|-| STABILITY |  |  |
-|-| SAFETY |  |  |
-|-| SAFETY OF CARGO |  |  |
-|-| COST |  |  |
-| 3. | USER FRIENDLY |  |  |
-|-| STABILITY |  |  |
-|-| SAFETY |  |  |
-|-| SAFETY OF CARGO |  |  |
-|-| COST |  |  |
-| 4. | USER FRIENDLY |  |  |
-|-| STABILITY |  |  |
-|-| SAFETY |  |  |
-|-| SAFETY OF CARGO |  |  |
-|-| COST |  |  |
+| 1. | USER FRIENDLY | 6 |  |
+|-| STABILITY | 0 |  |
+|-| SAFETY | -7 |  |
+|-| SAFETY OF CARGO | -10 |  |
+|-| COST | 0 |  |
+| 2. | USER FRIENDLY | 0 |  |
+|-| STABILITY | 0 |  |
+|-| SAFETY | 0 |  |
+|-| SAFETY OF CARGO | 0 |  |
+|-| COST | 0 |  |
+| 3. | USER FRIENDLY | 0 |  |
+|-| STABILITY | 16 |  |
+|-| SAFETY | 7 |  |
+|-| SAFETY OF CARGO | 10 |  |
+|-| COST | 0 |  |
+| 4. | USER FRIENDLY | -6 |  |
+|-| STABILITY | -8 |  |
+|-| SAFETY | 0 |  |
+|-| SAFETY OF CARGO | 0 |  |
+|-| COST | 5 |  |
 
 # CLUSTERED GLASS BOX
 
