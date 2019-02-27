@@ -10,3 +10,10 @@
 
 # weightage
 
+| objectives | weightage|
+|------------| ---------|
+|user friendly | 6 |
+|stability | 8 |
+|safety | 7 |
+|safety of cargo | 5 |
+
