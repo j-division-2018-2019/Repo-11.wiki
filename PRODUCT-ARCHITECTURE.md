@@ -26,30 +26,30 @@
 |STABILITY | 8 | 0 | DATUM | ++ | - |
 |SAFETY | 7 | - | DATUM | + | 0 |
 |SAFETY OF CARGO |  5 | -- | DATUM  | ++ | 0 |
-|COST | 5 | - | DATUM | 0 | + |
-|+ SCORE |  | 0 | 0 | 33 | 11 |
-|- SCORE |  | -16 | 0 | 0 | 8 |
-|TOTAL |  |  -16 | 0 | 33 | 3 |
+|COST | 5 | + | DATUM | 0 | + |
+|+ SCORE |  | 11 | 0 | 33 | 11 |
+|- SCORE |  | -17 | 0 | 0 | 8 |
+|TOTAL |  |  -6 | 0 | 33 | 3 |
 
 # JUSTIFICATION
 
 | DESIGN NUMBER | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |---------------|-----------|-------------|---------------|
-| 1. | USER FRIENDLY | 6 |  |
-|-| STABILITY | 0 |  |
-|-| SAFETY | -7 |  |
-|-| SAFETY OF CARGO | -10 |  |
-|-| COST | 0 |  |
-| 2. | USER FRIENDLY | 0 |  |
-|-| STABILITY | 0 |  |
-|-| SAFETY | 0 |  |
-|-| SAFETY OF CARGO | 0 |  |
-|-| COST | 0 |  |
-| 3. | USER FRIENDLY | 0 |  |
-|-| STABILITY | 16 |  |
+| 1. | USER FRIENDLY | 6 | it has only DC motors and it easy to use for the user |
+|-| STABILITY | 0 | as it works on the 2 wheels it may lose the balance so we don't think it is stable |
+|-| SAFETY | -7 | it may vibrate when it is moving |
+|-| SAFETY OF CARGO | -10 | it has no particular compartment to store the cargo so it may fall down when it starts to  move |
+|-| COST | 5 | as it requires only DC motors so it may cheaper than the other |
+| 2. | USER FRIENDLY | 0 | - |
+|-| STABILITY | 0 | - |
+|-| SAFETY | 0 | - |
+|-| SAFETY OF CARGO | 0 | - |
+|-| COST | 0 | - |
+| 3. | USER FRIENDLY | 0 | As we compared to the another one it is same as to the another one in the case of user friendly |
+|-| STABILITY | 16 | it is highly stable because it has a beam and clamps to move |
 |-| SAFETY | 7 |  |
-|-| SAFETY OF CARGO | 10 |  |
-|-| COST | 0 |  |
+|-| SAFETY OF CARGO | 10 | it has a separate compartment to store the cargo  |
+|-| COST | 0 | cost may equal as we compared to the another one because it also requires motors,metal etc.. |
 | 4. | USER FRIENDLY | -6 |  |
 |-| STABILITY | -8 |  |
 |-| SAFETY | 0 |  |
