@@ -47,14 +47,14 @@
 |-| COST | 0 | - |
 | 3. | USER FRIENDLY | 0 | As we compared to the another one it is same as to the another one in the case of user friendly |
 |-| STABILITY | 16 | it is highly stable because it has a beam and clamps to move |
-|-| SAFETY | 7 |  |
+|-| SAFETY | 7 | it has no sharp edges as compared to the datum it has sharp edges |
 |-| SAFETY OF CARGO | 10 | it has a separate compartment to store the cargo  |
 |-| COST | 0 | cost may equal as we compared to the another one because it also requires motors,metal etc.. |
-| 4. | USER FRIENDLY | -6 |  |
-|-| STABILITY | -8 |  |
-|-| SAFETY | 0 |  |
-|-| SAFETY OF CARGO | 0 |  |
-|-| COST | 5 |  |
+| 4. | USER FRIENDLY | -6 | it is tough to handle for the user because it has four robotic hands it may not work properly when it is moving |
+|-| STABILITY | -8 | due to the robotic hands used it may slip from the rope when it is moving so it is not stable |
+|-| SAFETY | 0 | it has sharp edges |
+|-| SAFETY OF CARGO | 0 | it has no separate compartment to store the cargo |
+|-| COST | 5 | it doesn't requires any costly material |
 
 # CLUSTERED GLASS BOX
 
