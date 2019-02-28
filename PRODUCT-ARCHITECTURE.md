@@ -22,14 +22,14 @@
 
 |OBJECTIVE | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4|
 |-----------|---------------|---------------|---------------|--------------|----------|
-|USER FRIENDLY | 6 | + | DATUM | 0 | - |
+|USER FRIENDLY | 6 | + | DATUM | 0 | + |
 |STABILITY | 8 | 0 | DATUM | ++ | - |
 |SAFETY | 7 | - | DATUM | + | 0 |
 |SAFETY OF CARGO |  5 | -- | DATUM  | ++ | 0 |
 |COST | 5 | - | DATUM | 0 | + |
-|+ SCORE |  | 0 | 0 | 33 | 5 |
-|- SCORE |  | -16 | 0 | 0 | 14 |
-|TOTAL |  |  -16 | 0 | 33 | 9 |
+|+ SCORE |  | 0 | 0 | 33 | 11 |
+|- SCORE |  | -16 | 0 | 0 | 8 |
+|TOTAL |  |  -16 | 0 | 33 | 3 |
 
 # JUSTIFICATION
 
