@@ -71,20 +71,30 @@
 
 | SB1 | SB2 |
 |-----|-----|
-| Data | 1 |
+| Data | 0 |
 | Material | 1 |
 | Energy | 0 |
-| Spatial | 0 |
+| Spatial | 1 |
 
 ## Justification
+
+PICKING AND UNPICKING UNIT to MOVEMENT UNIT(MATERIAL):The picked cargo is transfer to the movement unit for shifting it from one building to another building.
+
+PICKING AND UNPICKING UNIT to MOVEMENT UNIT(SPATIAL):These both systems are connected spatially by one degree of freedom.
 
 
 | SB2 | SB1 |
 |-----|-----|
-| Data | 0 |
+| Data | 1 |
 | Material | 1 |
 | Energy | 0 |
-| Spatial | 0 | 
+| Spatial | 1 | 
 
 ## Justification
+
+MOVEMENT UNIT to PICKING AND UNPICKING UNIT(DATA):After shifting the cargo to the respective destination, the signal is passed through the user interface unit to this unit.
+
+MOVEMENT UNIT to PICKING AND UNPICKING UNIT(MATERIAL):Shifted cargo is ready to unpick.
+
+MOVEMENT UNIT to PICKING AND UNPICKING UNIT(SPATIAL):Both the units are joined spatially by two degrees of freedom.
 
