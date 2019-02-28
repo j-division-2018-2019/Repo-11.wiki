@@ -26,10 +26,10 @@
 |STABILITY | 8 | 0 | DATUM | ++ | - |
 |SAFETY | 7 | - | DATUM | + | 0 |
 |SAFETY OF CARGO |  5 | -- | DATUM  | ++ | 0 |
-|COST | 5 | 0 | DATUM | 0 | + |
+|COST | 5 | - | DATUM | 0 | + |
 |+ SCORE |  | 0 | 0 | 33 | 5 |
-|- SCORE |  | 11 | 0 | 0 | 14 |
-|TOTAL |  |  -11 | 0 | 33 | 9 |
+|- SCORE |  | -16 | 0 | 0 | 14 |
+|TOTAL |  |  -16 | 0 | 33 | 9 |
 
 # JUSTIFICATION
 
@@ -67,20 +67,20 @@
 
 | SB1 | SB2 |
 |-----|-----|
-| Data |  |
-| Material |  |
-| Energy |  |
-| Spatial |  |
+| Data | 1 |
+| Material | 1 |
+| Energy | 0 |
+| Spatial | 0 |
 
 ## Justification
 
 
 | SB2 | SB1 |
 |-----|-----|
-| Data |  |
-| Material |  |
-| Energy |  |
-| Spatial |  | 
+| Data | 0 |
+| Material | 1 |
+| Energy | 0 |
+| Spatial | 0 | 
 
 ## Justification
 
