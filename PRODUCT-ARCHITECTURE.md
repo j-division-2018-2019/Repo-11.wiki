@@ -58,7 +58,9 @@
 
 # CLUSTERED GLASS BOX
 
-
+[
+![glass box](https://user-images.githubusercontent.com/47118028/53553809-7a87cf80-3b64-11e9-856d-23ee569c23e0.png)
+](url)
 
 # SUBSYSTEM LIST
 
