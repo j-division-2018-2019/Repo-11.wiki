@@ -98,3 +98,4 @@ MOVEMENT UNIT to PICKING AND UNPICKING UNIT(MATERIAL):Shifted cargo is ready to 
 
 MOVEMENT UNIT to PICKING AND UNPICKING UNIT(SPATIAL):Both the units are joined spatially by two degrees of freedom.
 
+
