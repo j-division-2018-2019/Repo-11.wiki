@@ -15,3 +15,8 @@ sl.no|part name|material used|description about part|quantity|fabrication
 3|Bolt|--|2 mm (14),4 mm (2),3 mm (1)|17|--
 4|Washer|Acrylic sheet|6mm diameter|3|--
 5|Washer|Iron metal|2mm diameter|5|--
+
+
+Flow chart:
+
+
