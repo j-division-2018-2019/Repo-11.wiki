@@ -18,5 +18,6 @@ sl.no|part name|material used|description about part|quantity|fabrication
 13|Bolt|--|[M4]50 mm (4), [M5]30mm (4),[M5],25mm(4),[M3] 45mm(4)|16|--
 14|Nut|--|5 mm (7),3mm (16),4mm(6)|29|--
 
+## Flow chart:
 
 
