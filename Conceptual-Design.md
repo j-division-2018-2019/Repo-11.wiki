@@ -59,7 +59,7 @@
 ### 4)A flexible link is mounted on the clamp for picking
 
 
-## Design Idea 2:
+# Design Idea 2:
 
 [
 ![image](https://user-images.githubusercontent.com/47118028/57323470-7a3b2000-7123-11e9-95bb-bf36d77b229e.png)
@@ -70,4 +70,4 @@
 ### 3)This system is controlled by Bluetooth module.
 ### 4)Cargo is to be manually placed on the platform and is picked by the bot.
 
-## Design Idea 3:
+# Design Idea 3:
