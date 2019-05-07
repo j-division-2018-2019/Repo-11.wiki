@@ -59,3 +59,6 @@
 ### 4)A flexible link is mounted on the clamp for picking
 
 
+Design Idea 2:
+
+
