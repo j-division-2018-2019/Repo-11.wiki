@@ -17,6 +17,9 @@ sl.no|part name|material used|description about part|quantity|fabrication
 5|Washer|Iron metal|2mm diameter|5|--
 
 
-Flow chart:
+## Flow chart:
 
+[
+![image](https://user-images.githubusercontent.com/47118028/57322890-401d4e80-7122-11e9-9ede-03d634794881.png)
+](url)
 
