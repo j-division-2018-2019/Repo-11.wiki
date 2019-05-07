@@ -81,3 +81,9 @@
 
 # Design Idea 4:
 
+[
+![image](https://user-images.githubusercontent.com/47118028/57324056-b4f18800-7124-11e9-90e6-bba8baa19849.png)
+](url)
+
+### 1)uses piston to move forward
+### 2)compartment stores the cargo using servo motors 
