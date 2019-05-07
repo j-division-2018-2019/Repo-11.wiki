@@ -19,7 +19,9 @@ sl.no|part name|material used|description about part|quantity|fabrication
 14|Nut|--|5 mm (7),3mm (16),4mm(6)|29|--
 
 ## Flow chart:
-
+[
+![image](https://user-images.githubusercontent.com/47118028/57321323-b4ee8980-711e-11e9-8ac8-94f47fbcfce4.png)
+](url)
 
 
 
