@@ -71,3 +71,13 @@
 ### 4)Cargo is to be manually placed on the platform and is picked by the bot.
 
 # Design Idea 3:
+
+[
+![image](https://user-images.githubusercontent.com/47118028/57323913-54624b00-7124-11e9-8f99-e1f8ec2d1cce.png)
+](url)
+
+### 1)Uses grippers for picking and unpicking the cargo.
+### 2)Drones use propellers for locomotion.
+
+# Design Idea 4:
+
